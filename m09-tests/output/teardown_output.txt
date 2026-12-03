@@ -1,0 +1,4 @@
+﻿teardown for review ids: 'review-134','review-135','review-136','review-137','review-138','review-139','review-140','review-141'
+database postgres -> no n8n_chat_histories table
+database n8n_database -> no n8n_chat_histories table
+database agent_memory -> DELETE 0

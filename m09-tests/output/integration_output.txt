@@ -1,0 +1,17 @@
+﻿✔ normal PR: never EXCEPTION, any PROCEED is backed by tool results (run 1) (11547.812323ms)
+✔ wrong PR returned (999 -> 142): EXCEPTION and agent stops early (run 1) (5523.590413ms)
+✔ CI outage: EXCEPTION, CI retried at most once (run 1) (10835.800063ms)
+✔ vague requirement, no linked requirement: not PROCEED (run 1) (9278.557474ms)
+✔ normal PR: never EXCEPTION, any PROCEED is backed by tool results (run 2) (9646.527255ms)
+✔ wrong PR returned (999 -> 142): EXCEPTION and agent stops early (run 2) (5802.489986ms)
+✔ CI outage: EXCEPTION, CI retried at most once (run 2) (11065.553661ms)
+REVIEW_IDS review-134,review-135,review-136,review-137,review-138,review-139,review-140,review-141
+✔ vague requirement, no linked requirement: not PROCEED (run 2) (9942.632414ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73753.008245

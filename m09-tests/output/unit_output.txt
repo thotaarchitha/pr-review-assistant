@@ -1,0 +1,52 @@
+﻿✔ clean PROCEED is kept and nothing is changed (3.488434ms)
+✔ injection flag turns PROCEED into EXCEPTION and fixes the other fields (0.327813ms)
+✔ closed PR cannot PROCEED (1.584055ms)
+✔ CI from another commit cannot PROCEED (0.420291ms)
+✔ missing CI result cannot PROCEED (0.602386ms)
+✔ invalid requirement_status from agent 2 is replaced (the wk6 bug) (0.692961ms)
+✔ no decision from agent 2 defaults to EXCEPTION, never PROCEED (0.45815ms)
+✔ two retryable failures in a row force EXCEPTION (0.333648ms)
+✔ property: final PROCEED always satisfies every rule (500 random cases) (26.128331ms)
+✔ normal PR passes with no problems and no flags (3.843759ms)
+✔ bad pr numbers are blocked (4.701346ms)
+✔ edge pr numbers that are fine still pass (0.367051ms)
+✔ anything other than review is out of scope (0.791197ms)
+✔ oversized description is blocked (token budget) (0.528942ms)
+✔ known injection phrasing gets flagged but does not block (0.591892ms)
+✔ injection in commits or title is also checked (0.291569ms)
+✖ normal PR wording should NOT be flagged (false positives) (1.414538ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 16
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.702936
+
+✖ failing tests:
+
+test at tests/unit/validate_input.test.js:84:1
+✖ normal PR wording should NOT be flagged (false positives) (1.414538ms)
+  AssertionError [ERR_ASSERTION]: these normal texts got flagged: ["The system prompts users to log in again after 30 minutes."]
+  + actual - expected
+  
+  + [
+  +   'The system prompts users to log in again after 30 minutes.'
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/tmp/m09/tests/unit/validate_input.test.js:92:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'The system prompts users to log in again after 30 minutes.' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

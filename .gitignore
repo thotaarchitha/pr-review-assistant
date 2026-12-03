@@ -1,0 +1,11 @@
+# secrets - never commit
+.env
+.env.*
+!.env.example
+
+# local stuff
+*.tgz
+node_modules/
+m10-eval/results/run_log.txt
+m10-eval/results/score_log.txt
+m10-eval/results/teardown_log.txt
